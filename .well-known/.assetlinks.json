@@ -1,0 +1,28 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.quotes_app.dev",
+      "sha256_cert_fingerprints": [
+        "56:48:8D:23:D4:DA:B4:4E:18:05:EC:1A:7D:7E:88:C6:F6:8C:06:9F:F9:79:CD:B3:F1:C7:5F:8B:79:D2:9E:C7"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.quotes_app",
+      "sha256_cert_fingerprints": [
+        "56:48:8D:23:D4:DA:B4:4E:18:05:EC:1A:7D:7E:88:C6:F6:8C:06:9F:F9:79:CD:B3:F1:C7:5F:8B:79:D2:9E:C7"
+      ]
+    }
+  }
+]
